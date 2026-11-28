@@ -104,11 +104,11 @@ the cost of running short balances the cost of a leftover unit.
 | Repo | What it is | Commits, last 30 days | Last commit |
 |---|---|---:|---|
 | [`reasonable-doubt`](https://github.com/sidharthjatt/reasonable-doubt) | contract-clause classifier on a CPU | 0 | 2 months ago |
-| [`honest-mistake`](https://github.com/sidharthjatt/honest-mistake) | multi-layer ML audit agent | 0 | 2 months ago |
-| [`predictive-engine`](https://github.com/sidharthjatt/predictive-engine) | stock-ranking thesis, NSE | 14 | 9 hours ago |
+| [`honest-mistake`](https://github.com/sidharthjatt/honest-mistake) | multi-layer ML audit agent | 1 | 8 hours ago |
+| [`predictive-engine`](https://github.com/sidharthjatt/predictive-engine) | stock-ranking thesis, NSE | 15 | 1 hour ago |
 | [`regret-zero`](https://github.com/sidharthjatt/regret-zero) | decision-regret inventory optimizer | 0 | 2 months ago |
 
-<sub>Auto-refreshed by a GitHub Action · last run 28 Nov 2026, 06:34 UTC</sub>
+<sub>Auto-refreshed by a GitHub Action · last run 28 Nov 2026, 19:36 UTC</sub>
 
 <!--METRICS:END-->
 
