@@ -50,6 +50,20 @@ My M.Tech thesis. A LightGBM model ranks NSE stocks every 20 trading days and th
 
 <br>
 
+### [Hybrid RAG Document Intelligence](https://github.com/sidharthjatt/hybrid-rag-document-intelligence)
+
+Ask a question about a PDF and get an answer written only from its text, with the pages it came from, or a plain "not found" when the document doesn't say. Search combines dense vectors with BM25, so it matches meaning as well as exact names and numbers. I tested it with 25 questions on one paper. For 18 of the 20 the paper answers, the evidence was in the top five chunks, and it refused all five that the paper doesn't. That is a small test, so I read the scores as a first check.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rag-dark.png">
+  <img src="assets/rag-light.png" alt="Where search ranked the evidence for 20 answerable questions: first for 13, second to fifth for 5, not in the top five for 2" width="100%">
+</picture>
+
+[Live demo](https://hybrid-rag-document-intelligence.streamlit.app) · [Evaluation](https://github.com/sidharthjatt/hybrid-rag-document-intelligence#evaluation)
+<br><sub>Qdrant · BM25 · fastembed · Groq · RAGAS · FastAPI · Docker · Streamlit · GitHub Actions</sub>
+
+<br>
+
 ---
 
 IIT JAM 2023 Mathematics, AIR 162 · GATE 2025 Data Science and AI, qualified · Department rank 4, IIT Jodhpur
