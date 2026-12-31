@@ -17,7 +17,7 @@ Is a large LLM worth paying for when a small fine-tuned model will do? I fine-tu
   <img src="assets/contract-light.png" alt="Macro-F1 by model: fine-tuned DeBERTa-v3 0.81, QLoRA Qwen2.5-1.5B 0.73, Claude Sonnet 5 zero-shot 0.61, Claude Haiku 4.5 zero-shot 0.57" width="100%">
 </picture>
 
-[Live demo](https://cost-aware-contract-intelligence-111680840326.asia-south1.run.app) · [Model on Hugging Face](https://huggingface.co/sidharthjatt/deberta-v3-base-ledgar) · [Report](https://github.com/sidharthjatt/cost-aware-contract-intelligence/blob/main/REPORT.md)
+[Model on Hugging Face](https://huggingface.co/sidharthjatt/deberta-v3-base-ledgar) · [Report](https://github.com/sidharthjatt/cost-aware-contract-intelligence/blob/main/REPORT.md)
 <br><sub>PyTorch · Hugging Face · QLoRA · ONNX Runtime · FastAPI · Docker · Cloud Run · GitHub Actions</sub>
 
 <br>
@@ -31,7 +31,7 @@ Public models on the Lending Club data often report AUCs above 0.90 because they
   <img src="assets/credit-light.png" alt="ROC-AUC on 2017 loans: logistic regression 0.714, tuned XGBoost 0.730, XGBoost with a planted leak 0.873, flagged by the agent in 3 of 3 runs" width="100%">
 </picture>
 
-[Live site](https://sidharthjatt.github.io/credit-risk-modeling-integrity-audit/) · [Replay the agent runs](https://sidharthjatt.github.io/credit-risk-modeling-integrity-audit/runs.html)
+[Results](https://sidharthjatt.github.io/credit-risk-modeling-integrity-audit/) · [Replay the agent runs](https://sidharthjatt.github.io/credit-risk-modeling-integrity-audit/runs.html)
 <br><sub>XGBoost · SHAP · Optuna · Anthropic API · PostgreSQL · pgvector</sub>
 
 <br>
